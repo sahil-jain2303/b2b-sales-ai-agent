@@ -1,0 +1,14 @@
+{
+  "name": "b2b-sales-ai-agent",
+  "private": true,
+  "workspaces": [
+    "apps/api"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @b2b-sales/api",
+    "dev": "npm run dev --workspace @b2b-sales/api",
+    "start": "npm run start --workspace @b2b-sales/api",
+    "test": "npm run test --workspace @b2b-sales/api",
+    "typecheck": "npm run typecheck --workspace @b2b-sales/api"
+  }
+}
